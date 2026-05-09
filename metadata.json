@@ -1,0 +1,6 @@
+{
+  "name": "CIS: Career Intelligence & Pipeline Automation",
+  "description": "Automated system for LinkedIn job ingestion, AI scoring (T-Shaped model), and strategic brief generation using Gemini 1.5 Pro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
